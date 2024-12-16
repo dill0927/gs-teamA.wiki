@@ -12,8 +12,8 @@
 * タスク作成は必ずプロジェクトオーナーが行う。詳細を書き込むのは担当者とする。
 * 期限は勝手に変更しない。
 * ステータスの更新は、以下のルールで行う（みんなで進捗を把握するため）
-　　Todo→InProgress：随時担当者で更新
-　　InProgress→Done：朝会もしくは夕会にて更新
+> * Todo→InProgress：随時担当者で更新
+  * InProgress→Done：朝会もしくは夕会にて更新
 
 ## [Github操作手順](https://github.com/mirianoda/gs-teamA/wiki/Github%E6%93%8D%E4%BD%9C%E6%89%8B%E9%A0%86)
 
