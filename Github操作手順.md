@@ -7,10 +7,10 @@
 | ブランチ名  |     役割      | 派生元 | マージ先 |
 | --- | ----------- | ------- | ------- |
 | main   | 公開するものを置くブランチ |      　　 |          |
-| develop-<user>    | 開発中のものを置くブランチ |      main |      main |
-| release    | 次にリリースするものを置くブランチ |     develop |      develop, main |
-| feature-*    | 新機能開発中に使うブランチ |   develop |      develop |
-| hotfix-*    | 公開中のもののバグ修正用ブランチ |     main |      develop, main |
+| develop-userid-YYYYMMDD    | 開発中のものを置くブランチ |      main |      main |
+| release-YYYYMMDD   | 次にリリースするものを置くブランチ |     develop |      develop, main |
+| feature-*-YYYYMMDD    | 新機能開発中に使うブランチ |   develop |      develop |
+| hotfix-*-YYYYMMDD   | 公開中のもののバグ修正用ブランチ |     main |      develop, main |
 
-feature-*やhotfix-*は、*には適当な名前をつける
+feature-*やhotfix-*は、*には機能名等の適当な名前をつける
 
