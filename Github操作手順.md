@@ -10,3 +10,11 @@ release	次にリリースするものを置くブランチ	develop	develop, mas
 feature-*	新機能開発中に使うブランチ	develop	develop
 hotfix-*	公開中のもののバグ修正用ブランチ	master	develop, master
 feature-*やhotfix-*は、*には適当な名前をつける
+
+| No   |     名前      | 得意言語 |
+| --- | ----------- | ------- |
+| 1    | 侍エンジニア1 |      php |
+| 2    | 侍エンジニア2 |      VBA |
+| 3    | 侍エンジニア3 |     Java |
+| 4    | 侍エンジニア4 |   python |
+| 5    | 侍エンジニア5 |     ruby |
