@@ -9,12 +9,14 @@ develop	開発中のものを置くブランチ	master	master
 release	次にリリースするものを置くブランチ	develop	develop, master
 feature-*	新機能開発中に使うブランチ	develop	develop
 hotfix-*	公開中のもののバグ修正用ブランチ	master	develop, master
-feature-*やhotfix-*は、*には適当な名前をつける
 
-| No   |     名前      | 得意言語 |
-| --- | ----------- | ------- |
-| 1    | 侍エンジニア1 |      php |
-| 2    | 侍エンジニア2 |      VBA |
-| 3    | 侍エンジニア3 |     Java |
-| 4    | 侍エンジニア4 |   python |
-| 5    | 侍エンジニア5 |     ruby |
+
+| ブランチ名  |     役割      | 派生元 | マージ先 |
+| --- | ----------- | ------- | ------- |
+| master   | 公開するものを置くブランチ |      　　 |          |
+| develop    | 開発中のものを置くブランチ |      master |      master |
+| release    | 次にリリースするものを置くブランチ |     develop |      develop, master |
+| feature-*    | 新機能開発中に使うブランチ |   develop |      develop |
+| hotfix-*    | 公開中のもののバグ修正用ブランチ |     master |      develop, master |
+
+feature-*やhotfix-*は、*には適当な名前をつける
