@@ -54,9 +54,14 @@ Tailwindを利用する
 * イシュー対応者のアサイン
 
 # 共通環境設定
- * [.env](https://lab18thgsacademy.slack.com/files/U07QJ09GZK2/F08530CU5FX/.env)
+* [.env](https://lab18thgsacademy.slack.com/files/U07QJ09GZK2/F08530CU5FX/.env)
 
- * [ほげほげ]()
+* ターミナル設定
+```
+#.zshrcの最後に下記を追記
+alias sail='[ -f sail ] && sh sail || sh vendor/bin/sail'
+```
+* [ほげほげ]()
 
 # 成果物
 ## 画面設計
